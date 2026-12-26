@@ -59,7 +59,9 @@ Ejecutar la aplicación:
 
 ### Aplicación interactiva
 
-Enlace público: pendiente de publicación.
+Enlace público: La aplicación CRM Analytics se encuentra desplegada en Streamlit Community Cloud y permite estimar el riesgo de abandono de clientes mediante el modelo Random Forest.
+
+[Acceder a CRM Analytics](https://aca1-crm-customer-churn.streamlit.app/)
 
 ### Video de sustentación
 
