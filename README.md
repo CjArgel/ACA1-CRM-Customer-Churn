@@ -65,4 +65,4 @@ Enlace público: La aplicación CRM Analytics se encuentra desplegada en Streaml
 
 ### Video de sustentación
 
-Enlace: pendiente de publicación.
+[Ver video de sustentación en YouTube](https://www.youtube.com/watch?v=evRm8WsJAco)
